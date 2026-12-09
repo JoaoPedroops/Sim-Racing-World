@@ -32,6 +32,37 @@ th {
        
 }
 
+button a {
+    text-decoration: none;
+    border: 0;
+}
+
+.bundle {
+    border: 1px solid #84968a;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.bundle-produtos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.bundle-produtos .produto {
+    flex: 1;
+    border: none;
+    margin-bottom: 0;
+}
+
+.bundle-sinal {
+    font-size: 30px;
+    font-weight: bold;
+}
+
 .tabela-comparacao td,
 .tabela-comparacao th {
     border: none;
@@ -128,6 +159,12 @@ th {
 @media(min-width: 48rem) {
     .grelha-produtos {
         grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 48rem) {
+    .bundle-produtos {
+        flex-direction: column;
     }
 }
 
