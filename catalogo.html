@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="CSS/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Catálogo</title>
+</head>
+
+<body>
+    <nav>
+        <button><a href="index.html" style="text-decoration: none;">Início</a></button>
+        <button><a href="catalogo.html" style="text-decoration: none;">Catálogo</a></button>
+        <button><a href="Campanhas/selecao.html" style="text-decoration: none;">Promoções</a></button>
+        <button><a href="carrinho.html" style="text-decoration: none;">Carrinho</a></button>
+    </nav>
+    <hr>
+    <main>
+        <h1>Catálogo Sim Racing World</h1>
+        <hr>
+        <h3>Escolhe o melhor produto para ti:</h3>
+
+        <form class="pesquisa-catalogo" action="catalogo.html" method="get">
+            <div class="campo">
+                <label for="pesquisa">Pesquisar produtos</label>
+                <input type="search" id="pesquisa" name="pesquisa" class="controlo">
+            </div>
+            <div class="campo">
+            <label for="filtro-categoria">Categoria</label>
+            <select id="filtro-categoria" name="categoria">
+                <option value="todas">Todas as categorias</option>
+                <option value="volantes">Volantes</option>
+                <option value="pedais">Pedais</option>
+            </select>
+            </div>
+            <button type="submit">Pesquisar</button>
+        </form>
+
+        <hr>
+
+        <section class="categorias" id="Volantes">
+            <h2 class="h2-M">Volantes</h2>
+            <p><a href="Campanhas/selecao.html#promocoesvolante" style="text-decoration: underline; color: red;">Volantes em
+                    destaque promocional</a></p>
+
+            <div class="grelha-produtos">
+                <section class="produto">
+                    <h3>Volante CSL ELITE PORSCHE VISION GT</h3>
+                    <img src="Imagens/Porsche.jpeg" alt="Volante CSL ELITE PORSCHE VISION GT"
+                        title="Volante CSL ELITE PORSCHE VISION GT" width="380" height="260">
+                    <p><strong>Descrição</strong></p>
+                    <p>Design inspirado em carros de competição GT, pega ergonómica e botões configuráveis para
+                        controlar funções do jogo.</p>
+                    <p><strong>Preço</strong></p>
+                    <p class="preco">349.99€</p>
+
+                    <form method="get">
+                        <label for="qtd-CSLELITE">Volante CSL ELITE PORSCHE VISION GT</label>
+                        <p>
+                            <input type="number" id="qtd-CSLELITE" name="quantidade" min="1" step="1" required
+                                class="controlo">
+                            <button type="submit">Adicionar ao carrinho</button>
+                        </p>
+                    </form>
+                    <button><a href="carrinho.html" style="text-decoration: none;">Adicionar ao carrinho</a></button>
+                    <button><a href="comparar.html" style="text-decoration: none;">Adicionar ao comparador</a></button>
+                </section>
+
+                <section class="produto">
+                    <h3>Volante CLUBSPORT RALLY SWEDEN para XBOX</h3>
+                    <img src="Imagens/Volanteprojeto.jpeg" alt="Volante CLUBSPORT RALLY SWEDEN"
+                        title="Volante CLUBSPORT RALLY SWEDEN" width="380" height="260">
+                    <p><strong>Descrição</strong></p>
+                    <p>Design inspirado nos ralis, revestimento aderente e formato pensado para jogos de rali na Xbox.
+                    </p>
+                    <p><strong>Preço</strong></p>
+                    <p class="preco">964.96€</p>
+                    <p style="text-decoration: underline;"><strong>Stock indisponível</strong></p>
+
+
+                    <form method="get">
+                        <label for="nome-cliente-rally">Nome:</label>
+                        <input type="text" id="nome-cliente-rally" name="nome" placeholder="Ex.: João" required
+                            class="controlo">
+                        <label for="quantidade-rally">Quantidade:</label>
+                        <select id="quantidade-rally" name="quantidade" required>
+                            <option value="">Escolhe a quantidade</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                        </select>
+                        <button type="submit">Submeter</button>
+                    </form>
+                    <br>
+                    <button><a href="comparar.html" style="text-decoration: none;">Adicionar ao comparador</a></button>
+                </section>
+            </div>
+        </section>
+        
+        <section class="categoria" id="Pedais">
+            <h2 class="h2-M">Pedais</h2>
+            <p><a href="Campanhas/selecao.html#promocoespedais" style="text-decoration: underline; color: red;">Pedais em destaque
+                    promocional</a></p>
+
+                <div class="grelha-produtos">
+                <section class="produto">
+                    <h3>Pedais CLUBSPORT V3 INVERTED</h3>
+                    <img src="Imagens/Inverted.jpeg" alt="Pedais CLUBSPORT V3 INVERTED"
+                        title="Pedais CLUBSPORT V3 INVERTED" width="380" height="260">
+                    <p><strong>Descrição</strong></p>
+                    <p>Conjunto com acelerador, travão e embraiagem, posição invertida e pedais ajustáveis.</p>
+                    <p><strong>Preço</strong></p>
+                    <p class="preco">449.99€</p>
+                    <button><a href="carrinho.html" style="text-decoration: none;">Adicionar ao carrinho</a></button>
+                </section>
+
+                <section class="produto">
+                    <h3>Pedais PODIUM SPORT</h3>
+                    <img src="Imagens/Pedais01.jpeg" alt="Pedais PODIUM SPORT" title="Pedais PODIUM SPORT" width="380"
+                        height="260">
+                    <p><strong>Descrição</strong></p>
+                    <p>Estrutura reforçada, travão com resistência ajustável e posição dos pedais personalizável.</p>
+                    <p><strong>Preço</strong></p>
+                    <p class="preco">599.99€</p>
+                    <button><a href="carrinho.html" style="text-decoration: none;">Adicionar ao carrinho</a></button>
+                </section>
+            </div>
+        </section>
+
+        <section class="categoria" id="Seletores">
+            <h2 class="h2-M">Seletores de mudanças</h2>
+
+            <div class="grelha-produtos">
+                <section class="produto">
+                    <h3>Seletor CLUBSPORT SHIFTER SQ V1.5</h3>
+                    <img src="Imagens/ShifterV1.5.jpeg" alt="Seletor CLUBSPORT SHIFTER SQ V1.5"
+                        title="Seletor CLUBSPORT SHIFTER SQ V1.5" width="380" height="260">
+                    <p><strong>Descrição</strong></p>
+                    <p>Permite mudanças sequenciais ou em padrão H, com pega confortável para jogos de rali e carros de
+                        estrada.</p>
+                    <p><strong>Preço</strong></p>
+                    <p class="preco">299.99€</p>
+                    <button><a href="carrinho.html" style="text-decoration: none;">Adicionar ao carrinho</a></button>
+                </section>
+
+                <section class="produto">
+                    <h3>Seletor CLUBSPORT SHIFTER V1.0</h3>
+                    <img src="Imagens/ShifterV1.0.jpeg" alt="Seletor CLUBSPORT SHIFTER V1.0"
+                        title="Seletor CLUBSPORT SHIFTER V1.0" width="380" height="260">
+                    <p><strong>Descrição</strong></p>
+                    <p>Seletor compacto em padrão H, adequado para jogos de condução e simulação.</p>
+                    <p><strong>Preço</strong></p>
+                    <p class="preco">229.99€</p>
+                    <button><a href="carrinho.html" style="text-decoration: none;">Adicionar ao carrinho</a></button>
+                </section>
+            </div>
+        </section>
+
+        <section class="categoria" id="Travoes-de-mao">
+            <h2 class="h2-M">Travões de mão</h2>
+
+            <div class="grelha-produtos">
+                <section class="produto">
+                    <h3>Travão de mão CLUBSPORT V2</h3>
+                    <img src="Imagens/HandbrakeV1.5.jpeg" alt="Travão de mão CLUBSPORT V2"
+                        title="Travão de mão CLUBSPORT V2" width="380" height="260">
+                    <p><strong>Descrição</strong></p>
+                    <p>Alavanca com pega confortável e resistência ajustável, indicada para jogos de rali.</p>
+                    <p><strong>Preço</strong></p>
+                    <p class="preco">229.99€</p>
+                    <button><a href="carrinho.html" style="text-decoration: none;">Adicionar ao carrinho</a></button>
+                </section>
+
+                <section class="produto">
+                    <h3>Travão de mão CLUBSPORT V1.5</h3>
+                    <img src="Imagens/HandbrakeV1.0.jpeg" alt="Travão de mão CLUBSPORT V1.5"
+                        title="Travão de mão CLUBSPORT V1.5" width="380" height="260">
+                    <p><strong>Descrição</strong></p>
+                    <p>Design compacto, com alavanca fácil de alcançar para controlar derrapagens.</p>
+                    <p><strong>Preço</strong></p>
+                    <p class="preco">179.99€</p>
+                    <button><a href="carrinho.html" style="text-decoration: none;">Adicionar ao carrinho</a></button>
+                </section>
+            </div>
+        </section>
+
+        <section class="categoria" id="Acessorios">
+            <h2 class="h2-M">Acessórios</h2>
+
+            <div class="grelha-produtos">
+                <section class="produto">
+                    <h3>Módulo PODIUM ADVANCED PADDLE</h3>
+                    <img src="Imagens/module.jpeg" alt="Módulo PODIUM ADVANCED PADDLE"
+                        title="Módulo PODIUM ADVANCED PADDLE" width="380" height="260">
+                    <p><strong>Descrição</strong></p>
+                    <p>Patilhas adicionais que permitem personalizar os comandos usados durante a simulação.</p>
+                    <p><strong>Preço</strong></p>
+                    <p class="preco">229.99€</p>
+                    <button><a href="carrinho.html" style="text-decoration: none;">Adicionar ao carrinho</a></button>
+                </section>
+
+                <section class="produto">
+                    <h3>STREAM DECK+</h3>
+                    <img src="Imagens/deck+.jpeg" alt="STREAM DECK+" title="STREAM DECK+" width="380" height="260">
+                    <p><strong>Descrição</strong></p>
+                    <p>Controlos personalizáveis para atalhos e aplicações, com botões de acesso rápido.</p>
+                    <p><strong>Preço</strong></p>
+                    <p class="preco">179.99€</p>
+                    <button><a href="carrinho.html" style="text-decoration: none;">Adicionar ao carrinho</a></button>
+                </section>
+            </div>
+        </section>
+
+        <section class="guia-escolha">
+            <h2 class="h2-M">Guia de escolha</h2>
+            <details>
+                <summary>Qual o melhor volante para o meu setup?</summary>
+                <p>O volante Volante CSL GT3, é um volante económico, robusto e bastante versátil para todos as bases de
+                    SIM RACING.</p>
+            </details>
+            <details>
+                <summary>Quais os pedais a escolher para o meu setup?</summary>
+                <p>Os Pedais CLUBSPORT V3 INVERTED são um bom produto para o começo de qualquer SIM RACER, também
+                    económicos robustos e que melhoram a tua condução.</p>
+            </details>
+            <details>
+                <summary>Qual o melhor ADD-ON a escolher para o meu setup?</summary>
+                <p>O STREAM DECK+ é um excelente produto para o começo da tua carreira SIM RACING, acrescenta mais
+                    funcionalidades de configuração além das que já tens no teu volante.</p>
+            </details>
+        </section>
+    </main>
+
+</body>
+
+</html>
