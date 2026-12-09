@@ -28,16 +28,28 @@ td,
 th {
     border-radius: 5px;
     border: 1px solid #0c0404be;
-    padding: 10px
-    
+    padding: 10px;
+       
 }
 
-caption {
-    border-radius: 5px;
-    border: 1px solid #0c0404be;
-    padding: 10px
+.tabela-comparacao td,
+.tabela-comparacao th {
+    border: none;
 }
 
+.tabela-encomenda {
+    border-collapse: collapse;
+}
+
+.tabela-encomenda td,
+.tabela-encomenda th {
+    border-radius: 0;
+}
+
+.tabela-encomenda caption {
+    border-radius: 0;
+    border-bottom: none;
+}
 
 
 
@@ -87,12 +99,6 @@ caption {
     margin-bottom: 0;
 }
 
-@media(min-width: 48rem) {
-    .grelha-produtos {
-        grid-template-columns: 1fr 1fr;
-    }
-}
-
 .controlo {
     padding: 1px;
 }
@@ -101,12 +107,6 @@ caption {
     font-weight: bolder;
 }
 
-.comparacao {
-    font-weight: bolder;
-    padding: 12px;
-    margin-bottom: 20px;
-    border-radius: 20px;
-}
 
 .pesquisa-catalogo {
     display: grid;
@@ -123,4 +123,15 @@ caption {
 .pesquisa-catalogo select {
     width: 100%;
     box-sizing: border-box;
+}
+
+@media(min-width: 48rem) {
+    .grelha-produtos {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.pesquisa-catalogo {
+    grid-template-columns: 2fr 1fr auto;
+    align-items: end;
 }
