@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="../CSS/style.css">
     <script src="../JS/calculos.js" defer></script>
+    <script src="../JS/carrinho.js" defer></script>
     <title>Carrinho Compras</title>
 </head>
 
@@ -27,48 +28,77 @@
             <caption>Resumo da encomenda</caption>
 
             <thead>
+
                 <tr>
                     <th scope="col">Produto</th>
                     <th scope="col">Preço</th>
                     <th scope="col">Quantidade</th>
                     <th scope="col">Subtotal</th>
                 </tr>
+
             </thead>
             <tbody>
+
                 <tr>
-                    <td style="text-align: center;">
+                    <td>
                         <img src="../Imagens/Porsche.jpeg" alt="Volante CSL ELITE PORSCHE VISION GT" style="width: 150px;">
                         <br>
                         Volante CSL ELITE PORSCHE VISION GT
                     </td>
-                    <td>349,99 €</td>
-                    <td style="text-align: center;">1</td>
-                    <td>349,99 €</td>
+                    <td id="precoPorsche">349,99 €</td>
+                    <td id="quantidadePorsche">3</td>
+                    <td id="subtotalPorsche">349,99 €</td>
                 </tr>
                 <tr>
-                    <td style="text-align: center;"><img style="width: 150px;" src="../Imagens/Inverted.jpeg"
+                    <td><img style="width: 150px;" src="../Imagens/Inverted.jpeg"
                             alt="Pedais CLUBSPORT V3 INVERTED" title="Pedais CLUBSPORT V3 INVERTED">
                         <br>
                         Pedais CLUBSPORT V3 INVERTED
                     </td>
 
                     <td>449.99 €</td>
-                    <td style="text-align: center;">1</td>
+                    <td>2</td>
                     <td>449.99 €</td>
                 </tr>
+
                 <tr>
-                    <td style="text-align: center;"><img style="width: 150px;" src="../Imagens/deck+.jpeg" alt="STREAM DECK+" title="STREAM DECK+">
+                    <td><img style="width: 150px;" src="../Imagens/Pedais01.jpeg"
+                            alt="Pedais PODIUM SPORT" title="Pedais PODIUM SPORT">
+                        <br>
+                        Pedais PODIUM SPORT
+                    </td>
+
+                    <td>599.99 €</td>
+                    <td>1</td>
+                    <td>599.99 €</td>
+                </tr>
+
+                <tr>
+                    <td><img style="width: 150px;" src="../Imagens/ShifterV1.5.jpeg"
+                            alt="Seletor CLUBSPORT SHIFTER SQ V1.5" title="Seletor CLUBSPORT SHIFTER SQ V1.5">
+                        <br>
+                        Seletor CLUBSPORT SHIFTER SQ V1.5
+                    </td>
+
+                    <td>299.99 €</td>
+                    <td>2</td>
+                    <td>299.99 €</td>
+                </tr>
+
+                <tr>
+                    <td><img style="width: 150px;" src="../Imagens/deck+.jpeg" alt="STREAM DECK+" title="STREAM DECK+">
                         <br>
                         STREAM DECK+
                     </td>
                     <td>179.99 €</td>
-                    <td style="text-align: center;">2</td>
+                    <td>4</td>
                     <td>359.98 €</td>
                 </tr>
+
             </tbody>
         </table>
 
-        <p><strong>Total da encomenda: 1.159,96 €</strong></p>
+        <p><strong>Total da encomenda: 3.869,88 €</strong></p>
 
         <hr>
         <ul class="categorias">
